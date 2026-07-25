@@ -1,0 +1,65 @@
+# Env
+.env
+.dev.vars
+*.local
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.vs/
+*.sublime-workspace
+*.sublime-project
+
+# AI Tooling
+opencode.json
+.opencode/
+.cursor/
+.copilot*
+.claude*
+.continue/
+.windsurf/
+.aider*
+.llm*
+
+# Editor temp files
+*.orig
+._*
+
+# Database
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Cache
+.eslintcache
+.stylelintcache
+*.cache
+.turbo/

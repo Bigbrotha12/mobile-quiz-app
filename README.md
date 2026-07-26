@@ -79,8 +79,8 @@ lib/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/Quiz-mobile-app.git
-   cd Quiz-mobile-app
+   git clone https://github.com/Bigbrotha12/mobile-quiz-app.git
+   cd mobile-quiz-app
    ```
 
 2. **Install dependencies**

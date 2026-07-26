@@ -52,6 +52,7 @@ Desktop.ini
 *.sublime-workspace
 *.sublime-project
 scripts/
+docs/
 
 # AI Tooling
 opencode.json

@@ -51,7 +51,7 @@ Desktop.ini
 .vs/
 *.sublime-workspace
 *.sublime-project
-scripts/
+scripts/*.sh
 docs/
 
 # AI Tooling

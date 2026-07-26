@@ -1,18 +1,37 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+*.iml
+build/
+lib/generated_plugin_registrant.dart
+linux/flutter/generated_plugin_registrant.*
+linux/flutter/generated_plugins.cmake
+macos/Flutter/GeneratedPluginRegistrant.swift
+windows/flutter/generated_plugin_registrant.*
+windows/flutter/generated_plugins.cmake
+ios/.symlinks/
+ios/Pods/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/app.flx
+ios/Flutter/app.zip
+ios/Flutter/flutter_assets/
+ios/Flutter/ServiceDefinitions.json
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.*
+android/.gradle/
+android/local.properties
+android/key.properties
+android/*.jks
+
 # Env
 .env
 .dev.vars
 *.local
-
-# Dependencies
-node_modules/
-.pnp
-.pnp.js
-
-# Build output
-dist/
-build/
-*.tsbuildinfo
-next-env.d.ts
 
 # Logs
 *.log
@@ -32,7 +51,7 @@ Desktop.ini
 .vs/
 *.sublime-workspace
 *.sublime-project
-scripts
+scripts/
 
 # AI Tooling
 opencode.json
@@ -60,7 +79,5 @@ coverage/
 .nyc_output/
 
 # Cache
-.eslintcache
-.stylelintcache
 *.cache
 .turbo/

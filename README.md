@@ -33,7 +33,7 @@ A Flutter mobile application for exam preparation through interactive quizzes, g
 
 | Home Screen | Quiz Mode | Results | Progress |
 |-------------|-----------|---------|----------|
-| ![Home](docs/screenshots/home.png) | ![Quiz](docs/screenshots/quiz.png) | ![Results](docs/screenshots/results.png) | ![Progress](docs/screenshots/progress.png) |
+| ![Home](assets/screenshots/homepage.png) | ![Quiz](assets/screenshots/quiz-section.png) | ![Results](assets/screenshots/quiz-results.png) | ![Progress](assets/screenshots/progress-report.png) |
 
 ## Tech Stack
 
@@ -157,10 +157,7 @@ Modify achievement definitions in `lib/models/achievement_definitions.dart`:
 Quiz-mobile-app/
 ├── assets/
 │   ├── fonts/              # Bundled fonts
-│   └── questions.db        # Question database
-├── docs/
-│   ├── DESIGN.md           # Design system documentation
-│   ├── PLAN.md             # Project plan and architecture
+│   ├── questions.db        # Question database
 │   └── screenshots/        # App screenshots
 ├── lib/
 │   ├── main.dart           # App entry point
@@ -194,7 +191,6 @@ The app uses 8 SQLite tables:
 ## Contributing
 
 Contributions are welcome! Areas where you can help:
-- Bug fixes (see `docs/BUG_FIXES.md` for known issues)
 - New features and enhancements
 - Test coverage improvements
 - Documentation updates
@@ -202,29 +198,12 @@ Contributions are welcome! Areas where you can help:
 
 Please open an issue or submit a pull request.
 
-## Known Issues
-
-See `docs/BUG_FIXES.md` for a list of known issues and their priority levels.
-
-## Roadmap
-
-- [ ] Dark mode support
-- [ ] iOS App Store release
-- [ ] Spaced repetition algorithm
-- [ ] Export/import progress
-- [ ] Multi-language support
-- [ ] Cloud sync for cross-device progress
-- [ ] Custom quiz creation by users
-
 ## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgments
 
-- Built with [Flutter](https://flutter.dev/)
-- State management by [Riverpod](https://riverpod.dev/)
-- Typography by [Google Fonts](https://fonts.google.com/)
 - Original question set from Spanish Ministry of Justice CCSE manual
 
 ## Contact
